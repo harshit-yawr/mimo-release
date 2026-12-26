@@ -1,7 +1,9 @@
 # Mimo Journal for Android
 
-[Latest release](https://github.com/harshit-yawr/mimo-release/releases/latest)
+[Download Mimo 1.0.0](https://github.com/harshit-yawr/mimo-release/releases/download/v1.0.0-build2-min1/Mimo-1.0.0.apk) · [Latest release and checksum](https://github.com/harshit-yawr/mimo-release/releases/latest)
 
-When a release is available, download **mimo.apk** from its Assets section and open it on Android. Check the published SHA-256 checksum before installing. Keep your current installation and back up your journal before updating. If Android rejects the update, keep the original installed and contact support.
+Requires Android 8.0 or newer. Open the downloaded APK and tap Install. Back up your journal before updating. If Android rejects an update, keep your existing installation and contact support.
 
-Only signed public Android builds belong here. Please send feedback through Settings in Mimo.
+[Website](https://mimojournal.xyz) · [Changelog](https://mimojournal.xyz/changelog) · [Privacy](https://mimojournal.xyz/privacy)
+
+Send feedback in Mimo under Settings or email harshitdevx@gmail.com.
